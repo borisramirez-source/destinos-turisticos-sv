@@ -1,0 +1,255 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:#00695c;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+#lg{
+    height: 7%;
+    width: 7%;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hamburguesa{
+    display:none;
+    font-size:2rem;
+    cursor:pointer;
+}
+
+/* SLIDER */
+
+.slider{
+    position:relative;
+    width:100%;
+    height:90vh;
+    overflow:hidden;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+    transition:opacity 1s ease-in-out;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.contenido-slider{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    text-align:center;
+    color:white;
+    background:rgba(0,0,0,.5);
+    padding:30px;
+    border-radius:10px;
+}
+
+.contenido-slider h1{
+    font-size:3rem;
+}
+
+.contenido-slider button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* INFO */
+
+.info{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.info-box{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+
+
+
+
+.info-box{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* EFECTO HOVER */
+
+.info-box:hover{
+    background-color: #0099cc;
+    color: white;
+    transform: translateY(-5px);
+}
+
+
+
+
+
+/* GALERÍA */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    transition:transform .4s;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    padding:15px;
+}
+
+/* FOOTER */
+
+footer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:#004d40;
+    color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .menu{
+        position:absolute;
+        top:80px;
+        right:0;
+        background:#00695c;
+        width:200px;
+        flex-direction:column;
+        text-align:center;
+        display:none;
+        padding:20px;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+
+    .hamburguesa{
+        display:block;
+    }
+
+    .contenido-slider h1{
+        font-size:2rem;
+    }
+
+}
+
+/* MÓVIL */
+
+@media(max-width:600px){
+
+    .galeria{
+        grid-template-columns:1fr;
+    }
+
+    .contenido-slider{
+        width:90%;
+    }
+
+}
+
+
+
+
+
+
+
+.redes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+
+.info-box2{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
